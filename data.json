@@ -1,0 +1,38 @@
+{
+  "alumnos": [
+    {
+      "id": 1,
+      "paterno": "Castelan",
+      "materno": "Duarte",
+      "nombre": "Alejandro",
+      "fechaNacimiento": "1999-11-20T00:00:00.000Z",
+      "carreraId": 1
+    },
+    {
+      "id": 2,
+      "paterno": "Castelan",
+      "materno": "Duarte",
+      "nombre": "Omar",
+      "fechaNacimiento": "1999-11-19",
+      "carreraId": null
+    },
+    {
+      "id": 3,
+      "paterno": "Castelan",
+      "materno": "Duarte",
+      "nombre": "Sergio David",
+      "fechaNacimiento": "1991-11-25",
+      "carreraId": null
+    }
+  ],
+  "carreras": [
+    {
+      "id": 1,
+      "nombre": "ISW"
+    },
+    {
+      "id": 2,
+      "nombre": "Industrial"
+    }
+  ]
+}
